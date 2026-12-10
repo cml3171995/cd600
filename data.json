@@ -1494,6 +1494,11 @@
      "date": "2026-12-09",
      "temp": 0.0,
      "eff": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "temp": -1.1,
+     "eff": 0.0
     }
    ],
    "parts": [
@@ -1502,8 +1507,8 @@
      "pour": "2026-10-09",
      "notified": false,
      "cum": 676.2,
-     "nday": 62,
-     "last": "2026-12-09",
+     "nday": 63,
+     "last": "2026-12-10",
      "est": "已达标",
      "age": 63,
      "sent": 0,
@@ -1516,8 +1521,8 @@
      "notified": false,
      "m7": 1,
      "cum": 176.7,
-     "nday": 27,
-     "last": "2026-12-09",
+     "nday": 28,
+     "last": "2026-12-10",
      "est": "2027-04-23",
      "age": 28
     },
@@ -1526,15 +1531,15 @@
      "pour": "2026-11-24",
      "notified": false,
      "cum": 102.8,
-     "nday": 16,
-     "last": "2026-12-09",
+     "nday": 17,
+     "last": "2026-12-10",
      "est": "2027-04-28",
      "age": 17,
      "m7": 1
     }
    ],
    "start_date": "2026-07-27",
-   "end_date": "2026-12-09",
+   "end_date": "2026-12-10",
    "sendkey_enc": "koENlZxixos23hHebe4XYVh6v2QruyR4Qbm9WI6uvcBPbQ==",
    "ch1_enc": "BRS9AgnSu2SmS26z3Xt8kaiKKNSbLrSIOswiyCXbFlXf/Q==",
    "ch2_enc": "BBu+AwvSv2SodEzhuHU8uZauMOHYDZn7RtM4gTXKPnXBiw==",
