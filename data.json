@@ -1514,6 +1514,11 @@
      "date": "2026-12-11",
      "temp": -0.4,
      "eff": 0
+    },
+    {
+     "date": "2026-12-12",
+     "temp": 0.4,
+     "eff": 0.4
     }
    ],
    "parts": [
@@ -1521,9 +1526,9 @@
      "name": "综合楼承台及地梁",
      "pour": "2026-10-09",
      "notified": false,
-     "cum": 676.2,
-     "nday": 64,
-     "last": "2026-12-11",
+     "cum": 676.6,
+     "nday": 65,
+     "last": "2026-12-12",
      "est": "已达标",
      "age": 65,
      "sent": 0,
@@ -1535,9 +1540,9 @@
      "pour": "2026-11-13",
      "notified": false,
      "m7": 1,
-     "cum": 176.7,
-     "nday": 29,
-     "last": "2026-12-11",
+     "cum": 177.1,
+     "nday": 30,
+     "last": "2026-12-12",
      "est": "2027-04-23",
      "age": 30
     },
@@ -1545,16 +1550,16 @@
      "name": "综合楼二层梁、板、柱",
      "pour": "2026-11-24",
      "notified": false,
-     "cum": 102.8,
-     "nday": 18,
-     "last": "2026-12-11",
+     "cum": 103.2,
+     "nday": 19,
+     "last": "2026-12-12",
      "est": "2027-04-28",
      "age": 19,
      "m7": 1
     }
    ],
    "start_date": "2026-07-27",
-   "end_date": "2026-12-11",
+   "end_date": "2026-12-12",
    "sendkey_enc": "koENlZxixos23hHebe4XYVh6v2QruyR4Qbm9WI6uvcBPbQ==",
    "ch1_enc": "BRS9AgnSu2SmS26z3Xt8kaiKKNSbLrSIOswiyCXbFlXf/Q==",
    "ch2_enc": "BBu+AwvSv2SodEzhuHU8uZauMOHYDZn7RtM4gTXKPnXBiw==",
