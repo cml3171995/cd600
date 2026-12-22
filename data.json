@@ -1618,6 +1618,11 @@
      "date": "2026-12-20",
      "temp": -1.7,
      "eff": 0.0
+    },
+    {
+     "date": "2026-12-21",
+     "temp": -0.8,
+     "eff": 0.0
     }
    ],
    "parts": [
@@ -1626,8 +1631,8 @@
      "pour": "2026-10-09",
      "notified": false,
      "cum": 677.6,
-     "nday": 73,
-     "last": "2026-12-20",
+     "nday": 74,
+     "last": "2026-12-21",
      "est": "已达标",
      "age": 74,
      "sent": 0,
@@ -1640,8 +1645,8 @@
      "notified": false,
      "m7": 1,
      "cum": 178.1,
-     "nday": 38,
-     "last": "2026-12-20",
+     "nday": 39,
+     "last": "2026-12-21",
      "est": "2027-04-23",
      "age": 39,
      "sent": 1,
@@ -1652,8 +1657,8 @@
      "pour": "2026-11-24",
      "notified": false,
      "cum": 104.2,
-     "nday": 27,
-     "last": "2026-12-20",
+     "nday": 28,
+     "last": "2026-12-21",
      "est": "2027-04-28",
      "age": 28,
      "m7": 1,
@@ -1665,14 +1670,14 @@
      "pour": "2026-12-14",
      "notified": false,
      "cum": 0.0,
-     "nday": 7,
-     "last": "2026-12-20",
+     "nday": 8,
+     "last": "2026-12-21",
      "est": "2027-05-04",
      "age": 8
     }
    ],
    "start_date": "2026-07-27",
-   "end_date": "2026-12-20",
+   "end_date": "2026-12-21",
    "sendkey_enc": "koENlZxixos23hHebe4XYVh6v2QruyR4Qbm9WI6uvcBPbQ==",
    "ch1_enc": "BRS9AgnSu2SmS26z3Xt8kaiKKNSbLrSIOswiyCXbFlXf/Q==",
    "ch2_enc": "BBu+AwvSv2SodEzhuHU8uZauMOHYDZn7RtM4gTXKPnXBiw==",
