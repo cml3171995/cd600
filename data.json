@@ -4856,6 +4856,11 @@
      "date": "2026-12-23",
      "temp": 4.5,
      "eff": 4.5
+    },
+    {
+     "date": "2026-12-24",
+     "temp": 2.1,
+     "eff": 2.1
     }
    ],
    "parts": [
@@ -4864,9 +4869,9 @@
      "pour": "2026-09-14",
      "notified": true,
      "sent": 1,
-     "cum": 1305.6,
-     "nday": 101,
-     "last": "2026-12-23",
+     "cum": 1307.7,
+     "nday": 102,
+     "last": "2026-12-24",
      "est": "已达标",
      "m7": 1,
      "m28": 1,
@@ -4877,9 +4882,9 @@
      "pour": "2026-08-30",
      "notified": true,
      "sent": 1,
-     "cum": 1661.8,
-     "nday": 116,
-     "last": "2026-12-23",
+     "cum": 1663.9,
+     "nday": 117,
+     "last": "2026-12-24",
      "est": "已达标",
      "m7": 1,
      "m28": 1,
@@ -4889,9 +4894,9 @@
      "name": "2号楼1层",
      "pour": "2026-09-30",
      "notified": false,
-     "cum": 943.2,
-     "nday": 85,
-     "last": "2026-12-23",
+     "cum": 945.3,
+     "nday": 86,
+     "last": "2026-12-24",
      "est": "已达标",
      "age": 86,
      "m7": 1,
@@ -4899,7 +4904,7 @@
     }
    ],
    "start_date": "2026-07-25",
-   "end_date": "2026-12-23",
+   "end_date": "2026-12-24",
    "sendkey_enc": "/PMTu6V4053ALASJCC1vQnIW4XI5/Tl5J9CaOICdt8AgWA==",
    "ch1_enc": "FwaDEBjoRna1WZQ8mFjf0uKGGuKpCInpt0UhqHcIGHWQ6A==",
    "lastpj": "2026-12-25"
